@@ -6,7 +6,7 @@
 2. Drop the jar into your `plugins/` folder
 3. Start the server — `config.yml` and class files generate automatically
 4. Create your first arena:
-5. /fta arena create `<name>`
+5. /fta arena create `name`
 
 
 5. Set up spawns, bounds, and enable the arena
