@@ -6,7 +6,7 @@ Arenas are the playable maps in FreezeTag. Each arena has its own spawns, bounds
 
 ## Creating an Arena
 
-/fta arena create `<name>`
+/fta arena create `name`
 
 
 
