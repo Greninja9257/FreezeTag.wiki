@@ -26,7 +26,7 @@ vote-lobby-min-players: 2
 abilities-enabled: true
 
 # Teleport players to world spawn after game ends
-teleport-on-end: true
+teleport-on-end: true```
 
 # Reloading
 After editing the config:
