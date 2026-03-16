@@ -32,5 +32,7 @@ teleport-on-end: true
 
 After editing the config:
 
-/fta reload
+
+`/fta reload`
+
 Arena data and class files are reloaded automatically.
