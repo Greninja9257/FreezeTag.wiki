@@ -6,7 +6,7 @@ Arenas are the playable maps in FreezeTag. Each arena has its own spawns, bounds
 
 ## Creating an Arena
 
-/fta arena create name
+/fta arena create `<name>`
 
 
 
@@ -14,11 +14,11 @@ Arenas are the playable maps in FreezeTag. Each arena has its own spawns, bounds
 
 | Step | Command |
 |---|---|
-| Set lobby spawn | `/fta arena setlobby `name`` |
-| Add runner spawn | `/fta arena addrunner `name`` |
-| Add tagger spawn | `/fta arena addtagger `name`` |
-| Set bounds | `/fta arena setbounds `name`` |
-| Enable arena | `/fta arena enable `name`` |
+| Set lobby spawn | `/fta arena setlobby `<name>`` |
+| Add runner spawn | `/fta arena addrunner `<name>`` |
+| Add tagger spawn | `/fta arena addtagger `<name>`` |
+| Set bounds | `/fta arena setbounds `<name>`` |
+| Enable arena | `/fta arena enable `<name>`` |
 
 > You can add multiple runner and tagger spawns. Players are distributed across them at game start.
 
