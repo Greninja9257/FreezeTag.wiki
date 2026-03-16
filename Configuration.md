@@ -28,7 +28,7 @@ abilities-enabled: true
 # Teleport players to world spawn after game ends
 teleport-on-end: true
 
-Reloading
+# Reloading
 After editing the config:
 
 
