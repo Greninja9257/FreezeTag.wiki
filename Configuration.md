@@ -1,7 +1,12 @@
 # Configuration
 
-# Config file location: plugins/FreezeTag/config.yml
+Config file location: `plugins/FreezeTag/config.yml`
 
+---
+
+## Options
+
+```yaml
 # Minimum players required to start a game
 min-players: 2
 
@@ -22,10 +27,10 @@ abilities-enabled: true
 
 # Teleport players to world spawn after game ends
 teleport-on-end: true
-Reloading Instructions
 ```
-After editing the config, run:
+Reloading
+After editing the config:
+
 
 /fta reload
-
-This will automatically reload the arena data and class files without restarting the server.
+Arena data and class files are reloaded automatically.
