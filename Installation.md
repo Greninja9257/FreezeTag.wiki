@@ -7,6 +7,8 @@
 3. Start the server — `config.yml` and class files generate automatically
 4. Create your first arena:
 /fta arena create <name>
+
+
 5. Set up spawns, bounds, and enable the arena
 6. Players join with `/ft join`
 
